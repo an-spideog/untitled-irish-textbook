@@ -75,7 +75,7 @@ To summarise this we can do a small table:
 >[!Warning]
 > *An* does not lenite d or t. In general mutations in Irish are sometimes cancelled out when the letters 'DNTLS' come together, and this is one of those situations.
 > - An opportunity - *deis*, the opportunity - *an deis*.
-> - A trial - *triail*, the triall - *an triail*.
+> - A trial - *triail*, the trial - *an triail*.
 > 
 > [Historical reason](dntls.md) if you're interested.
 ## Exercises

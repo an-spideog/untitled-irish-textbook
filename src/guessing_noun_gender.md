@@ -20,7 +20,7 @@ Unfortunately in Irish it's not always obvious which nouns are masculine or femi
 | peileadóir (m.)        | footballer                |
 | *cluiche* (m.)         | game                      |
 | *bia* (m.)             | food                      |
-| *amhránaí* (m.)    | singer                    |
+| *amhránaí* (m.)        | singer                    |
 | *leabharlann* (f.)     | library                   |
 | *bialann* (f.)         | restaurant                |
 | *amhránaíocht* (f.)    | (the practice of) singing |
@@ -31,16 +31,15 @@ A big way to tell is using the final consonant of a noun generally:
 
 For example:
 - Masculine
-	- *an fear*
 	- *an bóthar*
 	- *an t-asal*
 	- *an t-úll*
 	- *an samhradh*
 	- *an rud*
-	- *an peann*
 	- *an claíomh*
 	- *an capall*
 	- *an bord*
+	- *an claíomh*
 - Feminine
 	- *an chistin*
 	- *an oifig*
