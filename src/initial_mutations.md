@@ -16,7 +16,7 @@
 | *píopa*     | pipe                    |
 | *rós*       | rose                    |
 | *súil*      | eye                     |
-| *teach*     | house                   |
+| *tigh*      | house                   |
 | *peann*     | pen                     |
 | *mála*      | bag                     |
 | *mo* (l.)   | my                      |
@@ -49,24 +49,24 @@ Eclipsis is another mutation which occurs in Irish, and similarly the starting s
 
 To say 'their pen', we say *a bpeann*. Which is pronounced just like *a beann*, the original consonant is ignored.
 
-See below the changes that happen (you don't need to memorise these right now, they're just provided for reference).
+See below the changes that happen (you don't need to memorise these right now, they're just provided for reference).a
 
-| Original Consonant | Eclipsed Consonant | Example      | Note                                                                                                    |
-| ------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------- |
-| **Any vowel**      | n-(vowel)          | a n-úll      |                                                                                                         |
-| b                  | mb                 | a mbord      |                                                                                                         |
-| c                  | gc                 | a gcat       |                                                                                                         |
-| d                  | nd                 | a ndoras     |                                                                                                         |
-| f                  | bhf                | a bhfuinneog |                                                                                                         |
-| g                  | ng                 | a ngairdín   | **ng** is the only one of these which is pronounced in full, rather than just being pronounced as **n** |
-| h                  | h                  | a hata       |                                                                                                         |
-| l                  | l                  | a lón        |                                                                                                         |
-| m                  | m                  | a madra      |                                                                                                         |
-| n                  | n                  | a náire      |                                                                                                         |
-| p                  | bp                 | a bpíopa     |                                                                                                         |
-| r                  | r                  | a rós        |                                                                                                         |
-| s                  | s                  | a súil       |                                                                                                         |
-| t<br>              | dt                 | a dteach     |                                                                                                         |
+| Original Consonant | Eclipsed Consonant | Example            | Note                                                                                                    |
+| ------------------ | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------- |
+| **Any vowel**      | **n**-(vowel)      | *a **n**-úll*      |                                                                                                         |
+| b                  | **m**b             | *a **m**bord*      |                                                                                                         |
+| c                  | **g**c             | *a **g**cat*       |                                                                                                         |
+| d                  | **n**d             | *a **n**doras*     |                                                                                                         |
+| f                  | **bh**f            | *a **bh**fuinneog* |                                                                                                         |
+| g                  | **ng**             | *a **ng**airdín*   | **ng** is the only one of these which is pronounced in full, rather than just being pronounced as **n** |
+| h                  | h                  | *a hata*           |                                                                                                         |
+| l                  | l                  | *a lón*            |                                                                                                         |
+| m                  | m                  | *a madra*          |                                                                                                         |
+| n                  | n                  | *a náire*          |                                                                                                         |
+| p                  | **b**p             | *a **b**píopa*     |                                                                                                         |
+| r                  | r                  | *a rós*            |                                                                                                         |
+| s                  | s                  | *a súil*           |                                                                                                         |
+| t                  | **d**t             | *a **d**tigh*      |                                                                                                         |
 
 > [!Note]
 > If the original consonant was broad, the eclipsing consonant is broad too, if the original was slender, the eclipsing one will be slender.
@@ -84,3 +84,4 @@ Another thing to be aware of is that h- prefixing and lenition are never trigger
 So when are these two types of mutation used? That's a bit tricky to answer because it's not like there's a specific set of rules that trigger these things, they are used in many different parts of Irish grammar and it's easier to learn what parts those are as you study them, which is why I've included an introduction to these mutations right at the start, so you'll understand when I mention them going forward.
 
 It's best to think of the mutations like tools in your toolbox, I'll ask you to take them out later as we cover different grammar points, but you don't need to write down a list of every single situation where you might use them.
+
