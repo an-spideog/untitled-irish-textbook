@@ -1,8 +1,8 @@
 # Summary
-- [What is this?](whatisthis.md)
+- [What is this?](what_is_this.md)
 - [Greetings & Introduction]()
 - [Irish Spelling]()
-- [Initial Mutations]()
+- [Initial Mutations](initial_mutations.md)
 - [Nouns](nouns1.md)
 - [Guessing Noun Gender]()
 - [Pronouns & Classification with the Copula]()

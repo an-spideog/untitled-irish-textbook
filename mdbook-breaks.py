@@ -32,7 +32,9 @@ CALLOUT = re.compile(r"^\s*>\s*\[![A-Za-z]+\]\s*$")
 
 
 def add_breaks(text):
-    lines = text.split("\n")
+    # Files saved with Windows (CRLF) line endings would otherwise get the
+    # two spaces after the hidden \r, which breaks tables and paragraphs.
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     out = []
     fence = None  # the opening fence string while inside a code block
 

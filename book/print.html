@@ -37,10 +37,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-919c37b7.js";
+            window.path_to_searchindex_js = "searchindex-927dc4b3.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-4e87c3fb.js"></script>
+        <script src="toc-443feee4.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -181,12 +181,8 @@
 <p>My goal is to make something free and open source which can be copied and reused and repurposed for other dialects.</p>
 <p>Currently Untitled Irish Textbook is a work in progress and I’m focusing on writing what I would call ‘system’ chapters. In my mind there are kind of two major categories of grammar content:</p>
 <ul>
-<li>
-<p>Systems</p>
-</li>
-<li>
-<p>Tables</p>
-</li>
+<li>Systems</li>
+<li>Tables</li>
 </ul>
 <p>Systems are things that require explanation and can be difficult to understand (e.g. the copula, relative clauses, verbal nouns). Tables is everything else which just takes time to memorise and learn out of tables, but isn’t very challenging conceptually (e.g. verb conjugations, prepositional pronouns).</p>
 <p>In future I’d like to add the ‘tables’ content too to make this more comprehensive, but I’m prioritising ‘systems’.</p>
@@ -197,9 +193,165 @@
 <p>And then there’s the textbooks which claim to teach ‘standard’ Irish and give learner pronunciations or a mix of the dialects, or the ones which just skip any kind of explanations.</p>
 <p>So I’d like to try to make something better, or at least something good which can be built upon in future.</p>
 <div style="break-before: page; page-break-before: always;"></div>
+<h1 id="initial-mutations"><a class="header" href="#initial-mutations">Initial Mutations</a></h1>
+<h2 id="vocabulary"><a class="header" href="#vocabulary">Vocabulary</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Irish</th><th>English</th></tr>
+</thead>
+<tbody>
+<tr><td><span class="mdbook-audio-text" role="button" tabindex="0" data-state="idle" data-src="audio/%C3%BAll.wav" title="Play"><em>úll</em></span></td><td>apple</td></tr>
+<tr><td><em>bord</em></td><td>table</td></tr>
+<tr><td><em>cat</em></td><td>cat</td></tr>
+<tr><td><em>doras</em></td><td>door</td></tr>
+<tr><td><span class="mdbook-audio-text" role="button" tabindex="0" data-state="idle" data-src="audio/fuinneog.wav" title="Play"><em>fuinneog</em></span></td><td>window</td></tr>
+<tr><td><em>gairdín</em></td><td>garden</td></tr>
+<tr><td><em>hata</em></td><td>hat</td></tr>
+<tr><td><em>lón</em></td><td>lunch</td></tr>
+<tr><td><em>madra</em></td><td>dog</td></tr>
+<tr><td><em>náire</em></td><td>shame</td></tr>
+<tr><td><em>píopa</em></td><td>pipe</td></tr>
+<tr><td><em>rós</em></td><td>rose</td></tr>
+<tr><td><span class="mdbook-audio-text" role="button" tabindex="0" data-state="idle" data-src="audio/s%C3%BAil.wav" title="Play"><em>súil</em></span></td><td>eye</td></tr>
+<tr><td><em>teach</em></td><td>house</td></tr>
+<tr><td><em>peann</em></td><td>pen</td></tr>
+<tr><td><em>mála</em></td><td>bag</td></tr>
+<tr><td><em>mo</em> <span class="mdbook-mutation" data-tip="lenites" aria-label="(l.) lenites" tabindex="0">(l.)</span></td><td>my</td></tr>
+<tr><td><em>do</em> <span class="mdbook-mutation" data-tip="lenites" aria-label="(l.) lenites" tabindex="0">(l.)</span></td><td>your</td></tr>
+<tr><td><em>a</em> <span class="mdbook-mutation" data-tip="lenites" aria-label="(l.) lenites" tabindex="0">(l.)</span></td><td>his</td></tr>
+<tr><td><em>a</em> <span class="mdbook-mutation" data-tip="h- prefixes" aria-label="(h-) h- prefixes" tabindex="0">(h-)</span></td><td>her</td></tr>
+<tr><td>ár <span class="mdbook-mutation" data-tip="eclipses" aria-label="(e.) eclipses" tabindex="0">(e.)</span></td><td>our</td></tr>
+<tr><td><em>bhur</em> <span class="mdbook-mutation" data-tip="eclipses" aria-label="(e.) eclipses" tabindex="0">(e.)</span></td><td>your (plural) ; y’all’s</td></tr>
+<tr><td><em>a</em> <span class="mdbook-mutation" data-tip="eclipses" aria-label="(e.) eclipses" tabindex="0">(e.)</span></td><td>their</td></tr>
+</tbody>
+</table>
+</div>
+<p>This is a heads up about something that people sometimes find confusing in Irish, which is that words can take on what we call ‘mutations’ at the start, this means the beginning of the word can change as a result of grammar and the words around it.</p>
+<p>Think about how in english we can change the end of a word to turn it from singular to plural (cat -&gt; cat<strong>s</strong>).</p>
+<p>This kind of mutation to the end of words does happen in Irish, but some things also affect the start of words. Let’s look at some examples.</p>
+<h2 id="lenition"><a class="header" href="#lenition">Lenition</a></h2>
+<p><em>Peann</em> starts with a slender p sound, but when you want to say ‘my pen’ you say <em>mo <strong>ph</strong>eann</em>, this ph makes a slender f sound.</p>
+<p>This mutation is called lenition which means ‘softening’ or <em>séimhiú</em> in Irish. And that’s what the <span class="mdbook-mutation" data-tip="lenites" aria-label="(l.) lenites" tabindex="0">(l.)</span> I’ve included in the vocabulary box represents, <em>mo</em> lenites the word that follows it.</p>
+<p>So similarly we see that <em>mála</em> becomes <em>mo <strong>mh</strong>ála</em> (my bag).</p>
+<p>How all of these lenited consonants are pronounced is discussed in the [Spelling] section.</p>
+<p>There are other kinds of mutations though, so let’s talk about then and then we’ll discuss when they’re used.</p>
+<h2 id="eclipsis"><a class="header" href="#eclipsis">Eclipsis</a></h2>
+<p>Eclipsis is another mutation which occurs in Irish, and similarly the starting sound is changed, in this case rather than writing a ‘softened’ form using a h, a new consonant is written in front of the original, and its sound ‘eclipses’ the original.</p>
+<p>To say ‘their pen’, we say <em>a bpeann</em>. Which is pronounced just like <em>a beann</em>, the original consonant is ignored.</p>
+<p>See below the changes that happen (you don’t need to memorise these right now, they’re just provided for reference).</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Original Consonant</th><th>Eclipsed Consonant</th><th>Example</th><th>Note</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Any vowel</strong></td><td>n-(vowel)</td><td>a n-úll</td><td></td></tr>
+<tr><td>b</td><td>mb</td><td>a mbord</td><td></td></tr>
+<tr><td>c</td><td>gc</td><td>a gcat</td><td></td></tr>
+<tr><td>d</td><td>nd</td><td>a ndoras</td><td></td></tr>
+<tr><td>f</td><td>bhf</td><td>a bhfuinneog</td><td></td></tr>
+<tr><td>g</td><td>ng</td><td>a ngairdín</td><td><strong>ng</strong> is the only one of these which is pronounced in full, rather than just being pronounced as <strong>n</strong></td></tr>
+<tr><td>h</td><td>h</td><td>a hata</td><td></td></tr>
+<tr><td>l</td><td>l</td><td>a lón</td><td></td></tr>
+<tr><td>m</td><td>m</td><td>a madra</td><td></td></tr>
+<tr><td>n</td><td>n</td><td>a náire</td><td></td></tr>
+<tr><td>p</td><td>bp</td><td>a bpíopa</td><td></td></tr>
+<tr><td>r</td><td>r</td><td>a rós</td><td></td></tr>
+<tr><td>s</td><td>s</td><td>a súil</td><td></td></tr>
+<tr><td>t<br></td><td>dt</td><td>a dteach</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<blockquote class="blockquote-tag blockquote-tag-note">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p>
+<p>If the original consonant was broad, the eclipsing consonant is broad too, if the original was slender, the eclipsing one will be slender.</p>
+</blockquote>
+<h2 id="h--prefixing"><a class="header" href="#h--prefixing">h- Prefixing</a></h2>
+<p>Finally a simpler mutation. h- prefixing is just what it sounds like, the h sound being put at the start of a word.</p>
+<ul>
+<li><span class="mdbook-audio-text" role="button" tabindex="0" data-state="idle" data-src="audio/%C3%BAll.wav" title="Play"><em>úll</em></span> - apple, <em>a húll</em> - her apple</li>
+</ul>
+<p>This is not to be confused with lenition, which affects consonants, h- prefixing only affects<br>vowels and consonants remain unchanged:</p>
+<ul>
+<li><em>a peann</em> - her pen</li>
+</ul>
+<p>Another thing to be aware of is that h- prefixing and lenition are never triggered by the same word, a given word will only do one of them.</p>
+<h2 id="usage"><a class="header" href="#usage">Usage</a></h2>
+<p>So when are these two types of mutation used? That’s a bit tricky to answer because it’s not like there’s a specific set of rules that trigger these things, they are used in many different parts of Irish grammar and it’s easier to learn what parts those are as you study them, which is why I’ve included an introduction to these mutations right at the start, so you’ll understand when I mention them going forward.</p>
+<p>It’s best to think of the mutations like tools in your toolbox, I’ll ask you to take them out later as we cover different grammar points, but you don’t need to write down a list of every single situation where you might use them.</p>
+<style>
+.mdbook-audio-text{cursor:pointer;border-radius:3px;
+text-decoration:underline dotted;text-decoration-color:var(--links,#4183c4);
+text-underline-offset:.2em}
+.mdbook-audio-text:hover,.mdbook-audio-text:focus-visible{color:var(--links,#4183c4);
+background:var(--theme-hover,rgba(0,0,0,.05));outline:none}
+.mdbook-audio-text[data-state=playing]{color:var(--links,#4183c4);text-decoration-style:solid;
+background:var(--theme-hover,rgba(0,0,0,.05))}
+.mdbook-audio-text[data-state=error]{text-decoration-color:#c33;cursor:help}
+</style>
+<script>
+(function(){
+  if (window.__mdbookAudio) return; window.__mdbookAudio = true;
+  var current = null;
+  function reset(b){ b.dataset.state = "idle"; }
+  function fail(b){
+    b.dataset.state = "error"; b.title = "Could not play " + decodeURI(b.dataset.src);
+    if (current === b) current = null;
+  }
+  function toggle(b){
+    if (!b._audio) {
+      // Paths are relative to the book root; mdBook defines path_to_root on
+      // every page ("" or "../" etc.), so this works on print.html too.
+      var root = (typeof path_to_root !== "undefined") ? path_to_root : "";
+      b._audio = new Audio(root + b.dataset.src);
+      b._audio.addEventListener("ended", function(){ reset(b); if (current === b) current = null; });
+      b._audio.addEventListener("error", function(){ fail(b); });
+    }
+    var a = b._audio;
+    if (a.paused) {
+      if (current && current !== b) { current._audio.pause(); reset(current); }
+      a.currentTime = 0;
+      b.dataset.state = "playing"; b.title = "Play";
+      a.play().catch(function(err){
+        // NotAllowedError = autoplay blocked; leave it usable, not red.
+        if (err && err.name === "NotAllowedError") reset(b); else fail(b);
+      });
+      current = b;
+    } else {
+      a.pause(); reset(b); current = null;
+    }
+  }
+  function target(e){ return e.target.closest && e.target.closest(".mdbook-audio-text"); }
+  document.addEventListener("click", function(e){
+    var b = target(e);
+    if (!b) return;
+    e.preventDefault();
+    toggle(b);
+  });
+  // The clickable text is a <span role=button>, so give it button keys too.
+  document.addEventListener("keydown", function(e){
+    var b = target(e);
+    if (!b) return;
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(b); }
+  });
+})();
+</script>
+<style>
+.mdbook-mutation{position:relative;color:var(--mutation-color,#b58a00);font-weight:600;
+cursor:help;white-space:nowrap}
+.coal .mdbook-mutation,.navy .mdbook-mutation,.ayu .mdbook-mutation{--mutation-color:#f2c94c}
+.mdbook-mutation::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 4px);
+transform:translateX(-50%);padding:2px 7px;border-radius:4px;font-size:.75em;font-weight:400;
+white-space:nowrap;color:var(--bg);background:var(--fg);pointer-events:none;opacity:0;
+transition:opacity .12s;z-index:10}
+.mdbook-mutation:hover::after,.mdbook-mutation:focus-visible::after{opacity:1}
+.mdbook-mutation:focus-visible{outline:1px dotted var(--mutation-color,#b58a00);outline-offset:1px}
+</style>
+<div style="break-before: page; page-break-before: always;"></div>
 <h1 id="nouns-i---the-nominative"><a class="header" href="#nouns-i---the-nominative">Nouns I - The Nominative</a></h1>
 <p>Nouns in Irish can either be masculine or feminine, which I will denote going forward in all vocabulary boxes. It’s a little less obvious than in a language like Spanish or French where you use completely different forms of the article (<em>el</em> vs <em>la</em> etc.) but it does impact how the nouns behave.</p>
-<h2 id="vocabulary"><a class="header" href="#vocabulary">Vocabulary</a></h2>
+<h2 id="vocabulary-1"><a class="header" href="#vocabulary-1">Vocabulary</a></h2>
 <div class="table-wrapper">
 <table>
 <thead>
@@ -268,7 +420,7 @@
 <p><a href="dntls.html">Historical reason</a> if you’re interested.</p>
 </blockquote>
 <h2 id="exercises"><a class="header" href="#exercises">Exercises</a></h2>
-<h3 id="vocabulary-1"><a class="header" href="#vocabulary-1">Vocabulary</a></h3>
+<h3 id="vocabulary-1-1"><a class="header" href="#vocabulary-1-1">Vocabulary</a></h3>
 <div class="table-wrapper">
 <table>
 <thead>
@@ -309,6 +461,35 @@
 <li>The opportunity</li>
 <li>The summer</li>
 </ol>
+<details class="mdbook-collapse">  
+<summary>Answers</summary>
+<h3 id="irish-to-english"><a class="header" href="#irish-to-english">Irish to English</a></h3>
+<ol>
+<li>The knife</li>
+<li>A man</li>
+<li>The woman</li>
+<li>The apple</li>
+<li>The office</li>
+<li>A window</li>
+<li>A boy</li>
+<li>The eye</li>
+<li>A donkey</li>
+<li>A magazine</li>
+</ol>
+<h3 id="english-to-irish"><a class="header" href="#english-to-irish">English to Irish</a></h3>
+<ol>
+<li>Cailín</li>
+<li>Leabhar</li>
+<li>An rud</li>
+<li>An fhuinneog</li>
+<li>An tsráid</li>
+<li>An fear</li>
+<li>An bhó</li>
+<li>An áit</li>
+<li>An deis</li>
+<li>An samhradh</li>
+</ol>
+</details>
 <style>
 .mdbook-audio-text{cursor:pointer;border-radius:3px;
 text-decoration:underline dotted;text-decoration-color:var(--links,#4183c4);

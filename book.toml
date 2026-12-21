@@ -9,5 +9,13 @@ command = "python mdbook-audio.py"
 command = "python mdbook-breaks.py"
 before = ["audio"]
 
+[preprocessor.collapse]
+command = "python mdbook-collapse.py"
+before = ["breaks", "audio"]
+
+[preprocessor.mutations]
+command = "python mdbook-mutations.py"
+after = ["audio"]
+
 [output.html]
 additional-css = ["custom.css"]

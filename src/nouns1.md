@@ -113,3 +113,30 @@ To summarise this we can do a small table:
 8. The place
 9. The opportunity 
 10. The summer
+
+{{#collapse
+## Answers
+### Irish to English
+1. The knife
+2. A man
+3. The woman
+4. The apple
+5. The office
+6. A window
+7. A boy
+8. The eye
+9. A donkey
+10. A magazine
+
+### English to Irish
+1. Cailín
+2. Leabhar
+3. An rud
+4. An fhuinneog
+5. An tsráid
+6. An fear
+7. An bhó
+8. An áit
+9. An deis
+10. An samhradh
+}}
