@@ -1,0 +1,10 @@
+[book]
+title = "Untitled Irish Textbook"
+authors = ["An Spideog"]
+
+[preprocessor.audio]
+command = "python mdbook-audio.py"
+
+[preprocessor.breaks]
+command = "python mdbook-breaks.py"
+before = ["audio"]
