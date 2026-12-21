@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""mdBook preprocessor: highlights the mutation markers (l.), (e.) and (h-)
-in yellow, with a small tooltip on hover or keyboard focus:
+"""mdBook preprocessor: highlights grammar markers in colour, with a small
+tooltip on hover or keyboard focus:
 
-    (l.)  -> "lenites"
-    (e.)  -> "eclipses"
-    (h-)  -> "h- prefixes"
+    (l.)  -> "lenites"      yellow
+    (e.)  -> "eclipses"     yellow
+    (h-)  -> "h- prefixes"  yellow
+    (f.)  -> "feminine"     pink
+    (m.)  -> "masculine"    blue
 
 Code is left alone. Write \\(l.) to show a marker without highlighting.
 """
@@ -12,8 +14,15 @@ import json
 import re
 import sys
 
-MARKERS = {'l.': 'lenites', 'e.': 'eclipses', 'h-': 'h- prefixes'}
-TAG = re.compile(r'(\\?)\((l\.|e\.|h-)\)')
+# marker: (tooltip, kind); the kind picks the colour in ASSETS
+MARKERS = {
+    'l.': ('lenites', 'mutation'),
+    'e.': ('eclipses', 'mutation'),
+    'h-': ('h- prefixes', 'mutation'),
+    'f.': ('feminine', 'feminine'),
+    'm.': ('masculine', 'masculine'),
+}
+TAG = re.compile(r'(\\?)\((' + '|'.join(map(re.escape, MARKERS)) + r')\)')
 CODE = re.compile(r'^([ \t]*)(`{3,}|~{3,})[^\n]*\n.*?^\1\2[ \t]*$|(`+)[^`\n].*?\3'
                   r'|<(script|style)\b.*?</\4>',
                   re.S | re.M)
@@ -23,6 +32,10 @@ ASSETS = '''
 .mdbook-mutation{position:relative;color:var(--mutation-color,#b58a00);font-weight:600;
 cursor:help;white-space:nowrap}
 .coal .mdbook-mutation,.navy .mdbook-mutation,.ayu .mdbook-mutation{--mutation-color:#f2c94c}
+.mdbook-mutation[data-kind=feminine]{--mutation-color:#c2307a}
+.mdbook-mutation[data-kind=masculine]{--mutation-color:#1f6fc4}
+:is(.coal,.navy,.ayu) .mdbook-mutation[data-kind=feminine]{--mutation-color:#ff8ac4}
+:is(.coal,.navy,.ayu) .mdbook-mutation[data-kind=masculine]{--mutation-color:#6cb6ff}
 .mdbook-mutation::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 4px);
 transform:translateX(-50%);padding:2px 7px;border-radius:4px;font-size:.75em;font-weight:400;
 white-space:nowrap;color:var(--bg);background:var(--fg);pointer-events:none;opacity:0;
@@ -36,8 +49,8 @@ transition:opacity .12s;z-index:10}
 def render(m):
     if m.group(1):           # escaped: drop the backslash, no highlight
         return f'({m.group(2)})'
-    tip = MARKERS[m.group(2)]
-    return (f'<span class="mdbook-mutation" data-tip="{tip}" aria-label="({m.group(2)}) {tip}" '
+    tip, kind = MARKERS[m.group(2)]
+    return (f'<span class="mdbook-mutation" data-kind="{kind}" data-tip="{tip}" aria-label="({m.group(2)}) {tip}" '
             f'tabindex="0">({m.group(2)})</span>')
 
 

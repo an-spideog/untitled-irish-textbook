@@ -42,14 +42,16 @@ So similarly we see that *mála* becomes *mo **mh**ála* (my bag).
 
 How all of these lenited consonants are pronounced is discussed in the [Spelling] section.
 
-There are other kinds of mutations though, so let's talk about then and then we'll discuss when they're used.
+Some consonants, *l, n, r* don't get lenited, e.g. *lón* (lunch) -> *mo lón* (my lunch).
+
+There are other kinds of mutations too, so let's talk about then and then we'll discuss when they're used.
 
 ## Eclipsis
 Eclipsis is another mutation which occurs in Irish, and similarly the starting sound is changed, in this case rather than writing a 'softened' form using a h, a new consonant is written in front of the original, and its sound 'eclipses' the original. 
 
 To say 'their pen', we say *a bpeann*. Which is pronounced just like *a beann*, the original consonant is ignored.
 
-See below the changes that happen (you don't need to memorise these right now, they're just provided for reference).a
+See below the changes that happen (you don't need to memorise these right now, they're just provided for reference).
 
 | Original Consonant | Eclipsed Consonant | Example            | Note                                                                                                    |
 | ------------------ | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------- |
