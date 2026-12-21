@@ -1,6 +1,9 @@
 # Nouns I - The Nominative
 Nouns in Irish can either be masculine or feminine, which I will denote going forward in all vocabulary boxes. It's a little less obvious than in a language like Spanish or French where you use completely different forms of the article (*el* vs *la* etc.) but it does impact how the nouns behave.
 
+
+## Vocabulary
+
 | Irish           | English     |
 | --------------- | ----------- |
 | *fear* (m.)     | man         |
@@ -74,6 +77,9 @@ To summarise this we can do a small table:
 > - An opportunity - *deis*, the opportunity - *an deis*.
 > - A trial - *triail*, the triall - *an triail*.
 ## Exercises
+
+### Vocabulary
+
 | Irish          | English |
 | -------------- | ------- |
 | *bó* (f.)      | cow     |
@@ -103,5 +109,5 @@ To summarise this we can do a small table:
 6. The man
 7. The cow
 8. The place
-9. The kitchen
+9. The opportunity 
 10. The summer
