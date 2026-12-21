@@ -1,0 +1,5 @@
+/* mdBook centres tables by default; line them up with the text instead. */
+.content table {
+    margin-left: 0;
+    margin-right: auto;
+}

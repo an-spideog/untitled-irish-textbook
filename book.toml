@@ -8,3 +8,6 @@ command = "python mdbook-audio.py"
 [preprocessor.breaks]
 command = "python mdbook-breaks.py"
 before = ["audio"]
+
+[output.html]
+additional-css = ["custom.css"]

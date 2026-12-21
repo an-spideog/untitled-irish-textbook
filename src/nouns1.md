@@ -54,7 +54,7 @@ A window - *fuinneog*, the window - *an f**h**uinneog*.
 > An eye - *súil*, the eye - *an **t**súil*.
 > The *s* in *ts-* is completely silent. The word is said as if it were *an túil*.
 > 
-> Although this looks like eclipsis, this is really a special case of lenition. [Historical reason]() if you're interested.
+> Although this looks like eclipsis, this is really a special case of lenition. [Historical reason](ts.md) if you're interested.
 
 For nouns beginning with vowels the situation is different. *an* applies a **t- prefix** to masculine nouns and does **nothing** to feminine ones.
 
@@ -73,9 +73,11 @@ To summarise this we can do a small table:
 | Feminine  | *an c**h**istin* | *an oifig*     | *an **t**sráid* |
 
 >[!Warning]
-> *An* does not lenite d or t. In general mutations in Irish are sometimes cancelled out when the letters 'DNTLS' come together, and this is one of those situations. [Historical reason]() if you're interested.
+> *An* does not lenite d or t. In general mutations in Irish are sometimes cancelled out when the letters 'DNTLS' come together, and this is one of those situations.
 > - An opportunity - *deis*, the opportunity - *an deis*.
 > - A trial - *triail*, the triall - *an triail*.
+> 
+> [Historical reason](dntls.md) if you're interested.
 ## Exercises
 
 ### Vocabulary
