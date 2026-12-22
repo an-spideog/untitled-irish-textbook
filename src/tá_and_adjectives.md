@@ -29,7 +29,7 @@ The structure of these sentences is quite straight forward. If "tall" is *ard* t
 | *amaideach*   | stupid    |
 **Irish to English**
 1. *Tá sé mór.*
-2. *Táimid te.*
+2. *Táimíd te.*
 3. *Tá sí cliste.*
 4. *Tá sibh amaideach.*
 5. *Tá sé fuar.*
