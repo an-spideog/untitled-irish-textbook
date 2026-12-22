@@ -7,10 +7,10 @@
 | *gloine* (f.) | glass    |
 | *deoch* (f.)  | drink    |
 
-Most verbs in Irish are regular, which means they're conjugated following set patterns, there are only about 16 irregular verbs in Irish, which means that knowing your regular verb patterns will get you very far!
+Most verbs in Irish are regular, which means they're conjugated following the same patterns, there are only about 16 irregular verbs in Irish, which means that knowing your regular verb patterns will get you very far!
 
 > [!Note]
-> Sentence order in Irish is Verb-Subject-Object (VSO) which means that verbs come at the beginning of the sentence. [What are subjects and objects?]()
+> Sentence order in Irish is Verb-Subject-Object (VSO) which means that verbs come at the beginning of the sentence. [What are subjects and objects?](subjects_and_objects)
 > 
 > English on the other hand is Subject-Verb-Object, so the order of sentences is completely different.
 
@@ -20,30 +20,33 @@ The following is a table that shows the endings for regular verbs in the present
 
 | Irish         | English         | Ending      |
 | ------------- | --------------- | ----------- |
-| *dúnaim*      | I close         | -*aim*      |
-| *dúnann tú*   | you close       | -*ann tú*   |
-| *dúnann sé*   | he/it closes    | -*ann sé*   |
-| *dúnann sí*   | she/it closes   | -*ann sí*   |
-| *dúnaimíd*    | we close        | -*aimíd*    |
-| *dúnann sibh* | you (pl.) close | -*ann sibh* |
-| *dúnann siad* | they close      | -*ann siad* |
+| *dúnaim*      | I close         | -_aim_      |
+| *dúnann tú*   | you close       | -_ann tú_   |
+| *dúnann sé*   | he/it closes    | -_ann sé_   |
+| *dúnann sí*   | she/it closes   | -_ann sí_   |
+| *dúnaimíd*    | we close        | -_aimíd_    |
+| *dúnann sibh* | you (pl.) close | -_ann sibh_ |
+| *dúnann siad* | they close      | -_ann siad_ |
+
 
 | Irish           | English         | Ending       |
 | --------------- | --------------- | ------------ |
-| *brisim*        | I break         | -*im*        |
-| *briseann tú*   | you break       | -*eann tú*   |
-| *briseann sé*   | he/it breaks    | -*eann sé*   |
-| *briseann sí*   | sí/it breaks    | -*eann sí*   |
-| *brisimíd*      | we break        | -*imíd*      |
-| *briseann sibh* | you (pl.) break | -*eann sibh* |
-| *briseann siad* | they break      | -*eann siad* |
+| *brisim*        | I break         | -_im_        |
+| *briseann tú*   | you break       | -_eann tú_   |
+| *briseann sé*   | he/it breaks    | -_eann sé_   |
+| *briseann sí*   | she/it breaks   | -_eann sí_   |
+| *brisimíd*      | we break        | -_imíd_      |
+| *briseann sibh* | you (pl.) break | -_eann sibh_ |
+| *briseann siad* | they break      | -_eann siad_ |
+
 You'll notice here that inboth cases the endings are very similar and can really be summed up as
 
 | Person                                | Ending              |
 | ------------------------------------- | ------------------- |
-| I                                     | -*(a)im*            |
-| we                                    | -*(a)imid*          |
-| you, he, she, it, we, you (pl.), they | -*(e)ann* + pronoun |
+| I                                     | -_(a)im_            |
+| we                                    | -_(a)imid_          |
+| you, he, she, it, we, you (pl.), they | -_(e)ann_ + pronoun |
+
 And these endings are pronounced the same as well, the additional vowels are only inserted to align with Irish spelling that indicates whether the consonant is broad or slender.
 
 To construct a full sentence with both a subject and an object we can just put these together in the VSO order:
@@ -66,15 +69,16 @@ Read the vocabulary table and determine which verbs have slender endings and whi
 | *ól*    | drink                       |                          |
 | *seinn* | play (music, an instrument) |                          |
 | *fág*   | leave                       |                          |
+
 **Irish to English**
 1. *Briseann sé an fhuinneog.*
-2. *Dúnaimid an doras.*
+2. *Dúnaimíd an doras.*
 3. *Ólann tú.*
 4. *Ólann sí.*
 5. *Seinneann sibh.*
 6. *Fágaim.*
 7. *Dúnann tú.*
-8. *Cuirimid.*
+8. *Cuirimíd.*
 
 **English to Irish**
 1. I break the window.
