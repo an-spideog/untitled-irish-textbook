@@ -10,7 +10,7 @@
 Most verbs in Irish are regular, which means they're conjugated following the same patterns, there are only about 16 irregular verbs in Irish, which means that knowing your regular verb patterns will get you very far!
 
 > [!Note]
-> Sentence order in Irish is Verb-Subject-Object (VSO) which means that verbs come at the beginning of the sentence. [What are subjects and objects?](subjects_and_objects)
+> Sentence order in Irish is Verb-Subject-Object (VSO) which means that verbs come at the beginning of the sentence. [What are subjects and objects?](subjects_and_objects.md)
 > 
 > English on the other hand is Subject-Verb-Object, so the order of sentences is completely different.
 
