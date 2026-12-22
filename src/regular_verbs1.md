@@ -44,7 +44,7 @@ You'll notice here that inboth cases the endings are very similar and can really
 | Person                                | Ending              |
 | ------------------------------------- | ------------------- |
 | I                                     | -_(a)im_            |
-| we                                    | -_(a)imid_          |
+| we                                    | -_(a)imíd_          |
 | you, he, she, it, we, you (pl.), they | -_(e)ann_ + pronoun |
 
 And these endings are pronounced the same as well, the additional vowels are only inserted to align with Irish spelling that indicates whether the consonant is broad or slender.
