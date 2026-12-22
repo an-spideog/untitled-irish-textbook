@@ -49,6 +49,8 @@ You'll notice here that inboth cases the endings are very similar and can really
 
 And these endings are pronounced the same as well, the additional vowels are only inserted to align with Irish spelling that indicates whether the consonant is broad or slender.
 
+The connected forms, e.g. *brisim*, *dúnaimíd* are called "synthetic" forms, and some dialects use them more than others.  There are historically synthetic forms for some of the other pronouns as well, e.g. *dúnair* instead of *dúnann tú*, but they've become much less common.
+
 To construct a full sentence with both a subject and an object we can just put these together in the VSO order:
 - *Brisim an ghloine* - I break the glass.
 - *Dúnann sé an doras* - He closes the door.

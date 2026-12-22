@@ -7,7 +7,7 @@
 - [Guessing Noun Gender](guessing_noun_gender.md)
 - [Pronouns & Classification with the Copula](copula_classification.md)
 - [Regular Verbs](regular_verbs1.md)
-- [Tá and Adjectives]()
+- [Tá and Adjectives](tá_and_adjectives.md)
 - [Identification with the Copula]()
 - [Verb Particles - An, Ní, Nach, Go]()
 - [Verbal Nouns & The Continuous]()
