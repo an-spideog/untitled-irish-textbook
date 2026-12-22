@@ -1,7 +1,7 @@
 # What is this?
 This is Untitled Irish Textbook! A free online Irish textbook that I, [An Spideog](https://youtube.com/@an_spideog), am working on.
 
-My goal is to make something free and open source which can be copied and reused and repurposed for other dialects.
+My goal is to make something free and open source which can be copied and reused and repurposed for other dialects. For now it uses **Kerry Irish**.
 
 Currently Untitled Irish Textbook is a work in progress and I'm focusing on writing what I would call 'system' chapters. In my mind there are kind of two major categories of grammar content:
 - Systems
@@ -11,7 +11,9 @@ Systems are things that require explanation and can be difficult to understand (
 
 In future I'd like to add the 'tables' content too to make this more comprehensive, but I'm prioritising 'systems'.
 
-I'm building it in mdBook so the chapter files themselves are mostly markdown, and I'm running a preprocessor on them to add audio from [ABAIR](https://abair.ie) to the site.
+I'm building it in mdBook so the chapter files themselves are mostly markdown, and I'm running a preprocessor on them to add audio from [ABAIR](https://abair.ie)'s Danny voice to the site.
+
+<a href="https://abair.ie"><img src="images/abair-logo.svg" alt="ABAIR logo" width="140"></a>
 
 Ideally in the future I'd like to get a native speaker to record the audio but I think this serves as a decent demo.
 

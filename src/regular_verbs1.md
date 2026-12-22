@@ -1,0 +1,89 @@
+# Regular Verbs
+## Vocabulary
+| Irish         | English  |
+| ------------- | -------- |
+| *dún*         | to close |
+| *bris*        | to break |
+| *gloine* (f.) | glass    |
+| *deoch* (f.)  | drink    |
+
+Most verbs in Irish are regular, which means they're conjugated following set patterns, there are only about 16 irregular verbs in Irish, which means that knowing your regular verb patterns will get you very far!
+
+> [!Note]
+> Sentence order in Irish is Verb-Subject-Object (VSO) which means that verbs come at the beginning of the sentence. [What are subjects and objects?]()
+> 
+> English on the other hand is Subject-Verb-Object, so the order of sentences is completely different.
+
+In Irish, sometimes a verb will be formed in a way where the meaning of a pronoun is contained in it. For example *brisim*, just one word, means "I break". On the other hand, sometimes both a verb and a pronoun is used: *briseann sé* means "he breaks". 
+
+The following is a table that shows the endings for regular verbs in the present tense for verbs ending with a **broad** consonant (e.g. *dún*) and for those ending with a **slender** (e.g. *bris*) consonant.
+
+| Irish         | English         | Ending      |
+| ------------- | --------------- | ----------- |
+| *dúnaim*      | I close         | -*aim*      |
+| *dúnann tú*   | you close       | -*ann tú*   |
+| *dúnann sé*   | he/it closes    | -*ann sé*   |
+| *dúnann sí*   | she/it closes   | -*ann sí*   |
+| *dúnaimíd*    | we close        | -*aimíd*    |
+| *dúnann sibh* | you (pl.) close | -*ann sibh* |
+| *dúnann siad* | they close      | -*ann siad* |
+
+| Irish           | English         | Ending       |
+| --------------- | --------------- | ------------ |
+| *brisim*        | I break         | -*im*        |
+| *briseann tú*   | you break       | -*eann tú*   |
+| *briseann sé*   | he/it breaks    | -*eann sé*   |
+| *briseann sí*   | sí/it breaks    | -*eann sí*   |
+| *brisimíd*      | we break        | -*imíd*      |
+| *briseann sibh* | you (pl.) break | -*eann sibh* |
+| *briseann siad* | they break      | -*eann siad* |
+You'll notice here that inboth cases the endings are very similar and can really be summed up as
+
+| Person                                | Ending              |
+| ------------------------------------- | ------------------- |
+| I                                     | -*(a)im*            |
+| we                                    | -*(a)imid*          |
+| you, he, she, it, we, you (pl.), they | -*(e)ann* + pronoun |
+And these endings are pronounced the same as well, the additional vowels are only inserted to align with Irish spelling that indicates whether the consonant is broad or slender.
+
+To construct a full sentence with both a subject and an object we can just put these together in the VSO order:
+- *Brisim an ghloine* - I break the glass.
+- *Dúnann sé an doras* - He closes the door.
+
+> [!Note]
+> This is the present tense, and just like in English, the simple present tense refers to things that happen repeatedly rather than what's happening right now.
+>
+> "He closes the door (every day)" isn't the same as "He is closing the door (now)", we'll talk about the latter in another chapter.
+
+## Exercises
+Read the vocabulary table and determine which verbs have slender endings and which have broad.
+
+| Irish   | English                     | Broad or Slender Ending? |
+| ------- | --------------------------- | ------------------------ |
+| *bris*  | break                       | S                        |
+| *dún*   | close                       | B                        |
+| *cuir*  | put                         |                          |
+| *ól*    | drink                       |                          |
+| *seinn* | play (music, an instrument) |                          |
+| *fág*   | leave                       |                          |
+**Irish to English**
+1. *Briseann sé an fhuinneog.*
+2. *Dúnaimid an doras.*
+3. *Ólann tú.*
+4. *Ólann sí.*
+5. *Seinneann sibh.*
+6. *Fágaim.*
+7. *Dúnann tú.*
+8. *Cuirimid.*
+
+**English to Irish**
+1. I break the window.
+2. He drinks.
+3. We play.
+4. You (pl.) leave.
+5. They put.
+6. She breaks.
+7. We drink.
+8. I put.
+9. I play.
+10. She leaves.

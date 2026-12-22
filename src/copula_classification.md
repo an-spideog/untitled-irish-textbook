@@ -1,15 +1,15 @@
 # Copula I - Pronouns and classification
 The last chapters were a bit complex so we're going to talk about something a little simpler: pronouns. Irish has the following pronouns
 
-| English     | Irish - Conjunctive | Irish Disjunctive |     |
-| ----------- | ------------------- | ----------------- | --- |
-| I / Me      | *mé*                | *mé*              |     |
-| You         | *tú*                | *thú*             |     |
-| He / Him    | *sé*                | *é*               |     |
-| She / Her   | *sí*                | *í*               |     |
-| We / Us     |                     | *sinn*            |     |
-| You (pl.)   | *sibh*              | *sibh*            |     |
-| They / Them | *siad*              | *iad*             |     |
+| English     | Irish - Conjunctive | Irish Disjunctive |
+| ----------- | ------------------- | ----------------- |
+| I / Me      | *mé*                | *mé*              |
+| You         | *tú*                | *thú*             |
+| He / Him    | *sé*                | *é*               |
+| She / Her   | *sí*                | *í*               |
+| We / Us     |                     | *sinn*            |
+| You (pl.)   | *sibh*              | *sibh*            |
+| They / Them | *siad*              | *iad*             |
 > [!Note] 
 > Note the separate 'conjunctive' and 'disjunctive' forms. These are fairly similar to the difference between 'he' and 'him' in english, but the specific definition in Irish is that we use conjunctive ones when they **directly follow a verb** as its subject.
 
@@ -30,13 +30,13 @@ We'll come back to plurals, which can take a few different forms in Irish in a l
 
 ## Vocabulary
 
-| Irish           | Irish Plural   | English |
-| --------------- | -------------- | ------- |
-| *duine* (m.)    | *daoine*       | person  |
-| *múinteoir* (m) | *múinteoirí*   | teacher |
-| *dochtúir* (m)  | *dochtúirí*    | doctor  |
-| *eochair* (f.)  | *eochaireacha* | key     |
-| *madra* (m.)    | *madraí*       | dog     |
+| Irish            | Irish Plural   | English |
+| ---------------- | -------------- | ------- |
+| *duine* (m.)     | *daoine*       | person  |
+| *múinteoir* (m.) | *múinteoirí*   | teacher |
+| *dochtúir* (m.)  | *dochtúirí*    | doctor  |
+| *eochair* (f.)   | *eochaireacha* | key     |
+| *madra* (m.)     | *madraí*       | dog     |
 ## Examples
 *Is duine mé* - I am a person.
 *Is duine tú* - You are a person.
