@@ -15,7 +15,6 @@ Unfortunately in Irish it's not always obvious which nouns are masculine or femi
 | *dochtúir* (m.)        | doctor                    |
 | *polaitíocht* (f.)<br> | politics                  |
 | *sicín* (m.)           | chicken (meat)            |
-| *bileog* (f.)          | sheet (of paper)          |
 | *féasóg* (f.)          | beard                     |
 | peileadóir (m.)        | footballer                |
 | *cluiche* (m.)         | game                      |
@@ -49,6 +48,7 @@ For example:
 	- *an deis*
 	- *an nimh*
 	- *an triail*
+	- *an scoil*
 
 Beyond this, there's a few specific endings you can look out for which indicate the gender of a noun. Don't feel like you have to memorise these all at once, they're here as a reference but you'll get used to them over time.
 

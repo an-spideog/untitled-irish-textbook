@@ -9,7 +9,8 @@ mdbook-audio: an mdBook preprocessor that makes words play audio when clicked.
     {{#say an t-úll}}        explicit tag, for text that isn't in italics
 
 The file is found automatically: src/<audio-dir>/<text>.<ext>, trying
-mp3, ogg, opus, m4a, aac, wav, webm and flac. Letter case is ignored.
+mp3, ogg, opus, m4a, aac, wav, webm and flac. Letter case is ignored, and so
+is punctuation around the text: *an fear.* and *(an fear)* both play "an fear".
 Asterisk italics with no matching file are left alone silently (most
 italics aren't meant to be audio); {{#say}} with no file warns.
 
@@ -142,12 +143,27 @@ def plain_text(text):
     return re.sub(r"[*_`]", "", text).strip()
 
 
+# Punctuation ignored at either end of the text. Hyphens and apostrophes are
+# not here because they are part of the word in Irish (t-, h-, d', 'sea).
+EDGE_PUNCT = ' .,;:!?¿¡…()[]{}"“”«»–—'
+QUOTE_PAIRS = {"'": "'", "‘": "’"}
+
+
+def trim_punctuation(name):
+    """'(An fear.)' -> 'An fear'. Single quotes go only as a pair around it."""
+    name = name.strip(EDGE_PUNCT)
+    while len(name) > 2 and QUOTE_PAIRS.get(name[0]) == name[-1]:
+        name = name[1:-1].strip(EDGE_PUNCT)
+    return name
+
+
 _dir_cache = {}
 
 
 def find_audio(src_dir, audio_dir, name):
     """Return the path (relative to src/) of audio_dir/name.<ext>, or None.
-    Matching ignores letter case, so it behaves the same on every OS."""
+    Matching ignores letter case, so it behaves the same on every OS. A file
+    named exactly like the text wins; otherwise edge punctuation is ignored."""
     folder = os.path.join(src_dir, audio_dir)
     if folder not in _dir_cache:
         try:
@@ -155,10 +171,11 @@ def find_audio(src_dir, audio_dir, name):
         except OSError:
             _dir_cache[folder] = []
     files = {f.casefold(): f for f in _dir_cache[folder]}
-    for ext in AUDIO_EXTS:
-        hit = files.get(f"{name}.{ext}".casefold())
-        if hit:
-            return posixpath.join(audio_dir, hit)
+    for candidate in dict.fromkeys((name, trim_punctuation(name))):
+        for ext in AUDIO_EXTS:
+            hit = candidate and files.get(f"{candidate}.{ext}".casefold())
+            if hit:
+                return posixpath.join(audio_dir, hit)
     return None
 
 
@@ -179,7 +196,7 @@ def process_chapter(chapter, src_dir, cfg):
                 return m.group(0)
             name = plain_text(m.group("itext"))
             # Skip anything that can't be a plain file name.
-            if not name or re.search(r'[/\\<>:"|?]', name):
+            if re.search(r'[/\\<>:"|?]', trim_punctuation(name) or "?"):
                 return m.group(0)
             found = find_audio(src_dir, audio_dir, name) if src_dir else None
             if not found:

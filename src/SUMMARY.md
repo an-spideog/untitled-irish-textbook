@@ -5,7 +5,7 @@
 - [Initial Mutations](initial_mutations.md)
 - [Nouns](nouns1.md)
 - [Guessing Noun Gender](guessing_noun_gender.md)
-- [Pronouns & Classification with the Copula]()
+- [Pronouns & Classification with the Copula](copula_classification.md)
 - [Tá and Adjectives]()
 - [Regular Verbs]()
 - [Identification with the Copula]()
