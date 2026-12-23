@@ -9,6 +9,8 @@
 - [Regular Verbs](regular_verbs1.md)
 - [Tá and Adjectives](tá_and_adjectives.md)
 - [Classification with Two Nouns](copula_classification2.md)
+- [Mini-chapter: Plurals](plurals.md)
+- [Mini-chapter: is ea](is_ea.md)
 - [Identification with the Copula]()
 - [Verb Particles - An, Ní, Nach, Go]()
 - [Verbal Nouns & The Continuous]()
