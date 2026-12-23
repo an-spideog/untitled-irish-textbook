@@ -22,7 +22,7 @@ We can use these disjunctive forms along with *Is* to form our first sentences.
 
 - *Is fear mé* - I am a man.
 
-*Is* is what we call the Copula, it's kind of like the verb "to be" in english,  but it's not quite the same, we'll talk about the details more in the next chapter.
+*Is* is what we call the Copula, it's kind of like the verb "to be" in english,  but it's not quite the same, we'll talk about the details more in later chapters. Note that it goes at the **beginning** of the sentence, and the pronoun here goes at the end.
 
 We can use this structure for any kind of classification sentence, so that means we're saying that you are *a* man, or you are *a* girl or you are *a* plumber - one of a group, a category, a type of thing. Let's look at some more examples.
 

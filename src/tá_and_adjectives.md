@@ -16,7 +16,7 @@ Here are the forms of *bí* in the present tense:
 >[!Tip]
 > In the Kerry dialect, all of these forms also exist with the *t* lenited e.g. *tháim*, *thánn tú*. Those variants are perfectly correct but I'll write *tá* for the sake of consistency.
 
-The structure of these sentences is quite straight forward. If "tall" is *ard* then "I am tall" is *táim ard*. 
+The structure of these sentences is quite straight forward. If "tall" is *ard* then "I am tall" is *táim ard.* 
 ## Exercises
 | Irish         | English   |
 | ------------- | --------- |
@@ -27,6 +27,7 @@ The structure of these sentences is quite straight forward. If "tall" is *ard* t
 | *cliste*      | clever    |
 | *tábhachtach* | important |
 | *amaideach*   | stupid    |
+
 **Irish to English**
 1. *Tá sé mór.*
 2. *Táimíd te.*
