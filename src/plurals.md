@@ -58,10 +58,12 @@ For the profession words ending in _-(a)í_
 - *amhránaí* -> *amhránaithe*
 - *síceolaí* -> *síceolaithe*
 - *staraí* -> *staraithe*
-- _-a_, common for the _-lann_ and _-óg_ feminine endings
-	- *fuinneog* -> *fuinneoga*
-	- *leabharlann* -> *leabharlanna*
-	- *úll* -> *úlla*
+
+### _-a_
+Common for the _-lann_ and _-óg_ feminine endings
+- *fuinneog* -> *fuinneoga*
+- *leabharlann* -> *leabharlanna*
+- *úll* -> *úlla*
 
 You'll likely notice more patterns as you go through the book, but I wouldn't recommend worrying too much about nailing them down, because plurals aren't entirely regular in Irish it's very hard to describe exact rules for forming them. You'll have a much easier time just learning the plural forms for given words as you hear them.
 
