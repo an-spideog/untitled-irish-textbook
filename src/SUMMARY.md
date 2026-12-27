@@ -12,6 +12,8 @@
 - [Mini-chapter: Plurals](plurals.md)
 - [Mini-chapter: is ea](is_ea.md)
 - [Verb Particles - An, Ní, Ná](verb_particles.md)
+- [Questions and Negatives with the Copula](copula_questions.md)
+- [Mini-chapter: Yes and No](yes_no.md)
 - [Identification with the Copula]()
 - [Verbal Nouns & The Continuous]()
 - [Attributive Adjectives in the Singular]()
