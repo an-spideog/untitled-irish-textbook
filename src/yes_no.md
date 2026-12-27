@@ -12,3 +12,5 @@ This also applies to the copula, but to respond to questions we use the forms *I
 Seán: *Is ea.* - Yes.
 Áine: *An bean tú?* - Are you a woman?
 Seán: *Ní hea.* - No.
+
+*Is ea* is generally pronounced as just *sea*.
