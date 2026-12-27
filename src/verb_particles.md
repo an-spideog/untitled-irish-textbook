@@ -1,14 +1,14 @@
 # Verb Particles
 In Irish, to make a verb negative, or a question, or a negative question, we put a particle in front of it:
 *Brisim* - I break.
-***Ní** b**h**risim* - I don't break.
-***An m**briseann tú?* - Do you break?
-***Ná** briseann tú?* - Don't you break?
-
+*Ní b**h**risim* - I don't break.
+*An **m**briseann tú?* - Do you break?
+*Ná briseann tú?* - Don't you break?
+  
 *Ólaim* - I drink.
-***Ní** ólaim* - I don't drink.
-***An** ólann tú?*[^1] - Do you drink?
-***Ná h**ólann tú?* - Don't you drink?
+*Ní ólaim* - I don't drink.
+*An ólann tú?*[^1] - Do you drink?
+*Ná **h**ólann tú?* - Don't you drink?
 
 > [!Tip]
 > The idea of "negative questions" can sound a bit confusing but it maps directly onto the "Don't.../Doesn't..." structure of questions we have in English. It's a question where you think the answer is "yes".
