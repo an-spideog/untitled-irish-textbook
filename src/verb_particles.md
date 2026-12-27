@@ -1,4 +1,4 @@
-# Verbs III - Verb Particles
+# Verb Particles
 In Irish, to make a verb negative, or a question, or a negative question, we put a particle in front of it:
 *Brisim* - I break.
 ***Ní** b**h**risim* - I don't break.
@@ -18,23 +18,23 @@ In Irish, to make a verb negative, or a question, or a negative question, we put
 
 ## Vocabulary
 
-| Irish         | English                              |
-| ------------- | ------------------------------------ |
-| *ní* (l.)     | (negative verb particle)             |
-| *an* (e.)     | (question verb particle)             |
-| *ná* (h-)     | (negative question verb particle)    |
-| *caill*       | lose                                 |
-| *rith*        | run                                  |
-| *glan*        | clean                                |
-| *buail*       | hit, strike                          |
-| *go minic*    | often                                |
-| *uaireanta*   | sometimes                            |
-| *de ghnáth*   | normally<br>                         |
-| *i gcónaí*    | always                               |
-| *riamh*       | ever, (never in a negative sentence) |
-| *bainne* (m.) | milk                                 |
-| *rí* (m.)     | king                                 |
-| *beoir* (f.)  | beer                                 |
+| Irish         | English                              |     |
+| ------------- | ------------------------------------ | --- |
+| *ní* (l.)     | (negative verb particle)             |     |
+| *an* (e.)     | (question verb particle)             |     |
+| *ná* (h-)     | (negative question verb particle)    |     |
+| *caill*       | lose                                 |     |
+| *rith*        | run                                  |     |
+| *glan*        | clean                                |     |
+| *buail*       | hit, strike                          |     |
+| *go minic*    | often                                |     |
+| *uaireanta*   | sometimes                            |     |
+| *de ghnáth*   | normally<br>                         |     |
+| *i gcónaí*    | always                               |     |
+| *riamh*       | ever, (never in a negative sentence) |     |
+| *bainne* (m.) | milk                                 |     |
+| *rí* (m.)     | king                                 |     |
+| *beoir* (f.)  | beer                                 |     |
 
 
 > [!Note]
