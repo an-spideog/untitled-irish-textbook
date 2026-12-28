@@ -1,6 +1,6 @@
 # Summary
 - [\[Context\] What is this?](what_is_this.md)
-- [Greetings & Introduction]()
+- [Greetings](greetings.md)
 - [Irish Spelling]()
 - [Initial Mutations](initial_mutations.md)
 - [Nouns](nouns1.md)
@@ -14,7 +14,7 @@
 - [Verb Particles - An, Ní, Ná](verb_particles.md)
 - [Questions and Negatives with the Copula](copula_questions.md)
 - [Mini-chapter: Yes and No](yes_no.md)
-- [Identification with the Copula]()
+- [Identification with the Copula](copula_identification.md)
 - [Verbal Nouns & The Continuous]()
 - [Attributive Adjectives in the Singular]()
 - [Verbal Nouns and the Inifinitive]()
