@@ -19,7 +19,7 @@
 - [Verbal Nouns & The Continuous](continuous.md)
 - [Tables: the past tense]()
 - [Tables: the future tense]()
-- [Attributive Adjectives in the Singular]()
+- [Attributive Adjectives in the Singular](adjectives_singular.md)
 - [Verbal Nouns and the Inifinitive]()
 - [Plural Nouns]()
 - [Plural Adjectives]()
