@@ -1,19 +1,19 @@
 # Adjectives I (Singular)
 ## Vocab
-| Irish                    | English             |
-| ------------------------ | ------------------- |
-| *cróga*                  | brave               |
-| *ciúin*                  | quiet               |
-| *ollmhór*                | huge                |
-| *greannmhar*             | funny               |
-| *casta*                  | complicated, tricky |
-| *deacair*                | difficult           |
-| *simplí*                 | simple              |
-| *gearr*                  | short               |
-| *fada*                   | long                |
-| *scéal*, *scéalta* (m.)  | story, news         |
-| *freagra, freagraí* (m.) | answer              |
-| *deas*                   | nice                |
+| Irish                      | English             |
+| -------------------------- | ------------------- |
+| *cróga*                    | brave               |
+| *ciúin*                    | quiet               |
+| *ollmhór*                  | huge                |
+| *greannmhar*               | funny               |
+| *casta*                    | complicated, tricky |
+| *deacair*                  | difficult           |
+| *simplí*                   | simple              |
+| *gearr*                    | short               |
+| *fada*                     | long                |
+| *scéal*, *scéalta* (m.)    | story, news         |
+| *freagra*, *freagraí* (m.) | answer              |
+| *deas*                     | nice                |
 ## Lesson
 We previously learned how to say, for example, "The window is big" - *Tá an fhuinneog mór.* But if we want the adjective to just describe the noun, like saying "a big window", how would we do that?
 
